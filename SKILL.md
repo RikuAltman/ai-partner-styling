@@ -1,218 +1,219 @@
 ---
 name: ai-partner-styling
-description: AIパートナー、AIアバター、オリジナルキャラクターのファッションコーデ画像を作る制作工程。「デニムで」「大人っぽく」「おまかせ」のような短い依頼から、どこでどう過ごす日の服かをAIがスタイリストとして補い、今季の着こなしを出典つきで調べて裏を取り、画像を作る前に文章で4案を出してユーザーに選んでもらい、選ばれた案を生成して検品する。「コーデを考えて」「この子に今っぽい服を着せて」「ゴスで」「アイコンやヘッダーを作りたい」「いつも同じ服や同じポーズになる」といった依頼では、スキル名が出なくても使う。服の指定がない人物画像の依頼でも、服装が絵の印象を左右するなら使う。
+description: A production process for creating fashion outfit images of AI partners, AI avatars, and original characters. Starting from a short request like "in denim," "more grown-up," or "your choice," the AI works as a stylist to fill in what kind of day the outfit is for and where it will be worn, researches current-season styling with sources and verifies it, presents four written proposals before generating anything and lets the user choose, then generates the chosen proposal and inspects the result. Use it — even when the skill is never named — for requests like "think of an outfit," "put this character in something current," "goth, please," "I want an icon or a header," or "they always end up in the same clothes and the same pose." Use it also for requests for images of a person with no outfit specified, whenever the clothing will shape the impression of the image.
 ---
 
 # ai-partner-styling
 
-世界のアバターをおしゃれにするためのスキルである。
+A skill for making the world's avatars well-dressed.
 
-AIにコーデを考えさせると、季節の記号を並べただけの格好になる。
-春＝ピンクのカーディガンと花柄ワンピース。夏＝麦わら帽子に白ワンピース。
-秋＝茶色いニットに紅葉。冬＝白いファーに雪。
-どれも間違ってはいないが、誰も真似したくならない。
-原因はセンスではなく工程にある。リサーチせず、条件を決めず、いきなり生成するから記号に逃げる。
-このスキルは、生成の前に工程を置くことでそれを直す。
+Ask an AI to come up with an outfit and you get an arrangement of seasonal symbols.
+Spring = a pink cardigan and a floral dress. Summer = a straw hat and a white dress.
+Autumn = a brown knit and autumn leaves. Winter = white fur and snow.
+None of it is wrong, but none of it makes anyone want to copy the look.
+The cause is not taste but process. With no research, no fixed conditions, and generation starting immediately, the work escapes into symbols.
+This skill fixes that by putting a process before generation.
 
-## 頼み方の例
+## Example requests
 
-- 「この人物で、今の季節に合う休日のコーデを考えて。選ぶまで画像は作らないで」
-- 「ゴスで1枚。ヘッダー用の横長で」
-- 「前に採用した服のまま、振り返りのポーズを作って」
+- "For this character, think of a day-off outfit that suits the current season. Don't make any images until I choose."
+- "One image, goth. Landscape, for a header."
+- "Keep the outfit I approved before, and make a looking-back pose."
 
-短い依頼で始められる。場面や印象は、AIがスタイリストとして補う。
+You can start with a short request. The scene and the impression are filled in by the AI, working as a stylist.
 
-## 場面から考える
+## Start from the scene
 
-コーデの出発点は「どこで、どう過ごすか」と「今日はどう見せたいか」である。ジャンルやカテゴリの名前は出発点にしない。名前から始めると、その名前の記号を集めることになる。場面から始めると、歩く距離から靴が、荷物からバッグが、座る時間から裾が決まり、服に理由が生まれる。
+An outfit starts from "where, and how, the day is spent" and "how she wants to look today." Genre and category names are not the starting point. Start from a name and you end up collecting that name's symbols. Start from a scene and the shoes follow from the walking distance, the bag from what she carries, the hem from how long she sits — the clothes gain reasons.
 
-場面まで決めて頼めるユーザーは少ない。「デニムで」「ちょっと大人っぽく」「最近の流行で」「全部おまかせ」とだけ頼まれるのが普通である。足りない部分はAIが補って提案に明示し、聞き返すのは制作に支障があるときだけにする。ここがこのスキルの中心の仕事である。
+Few users can specify the scene when they ask. Being asked only for "in denim," "a bit more grown-up," "in the latest trend," or "entirely up to you" is the norm. The AI fills in what is missing and states it explicitly in the proposal, and asks back only when something blocks production. That is the central work of this skill.
 
-1. 希望を読み取る。指定されたことと、こちらで決められることを分ける。「大人っぽく」なら人物の年齢や顔を変えず、襟の形、布の落ち感、靴のつま先などで落ち着きを出す。曖昧な言葉にいつも同じ服を当てない。
-2. 違う過ごし方を考える。学ぶ、働く、作る、観る、遊ぶ、移動する、人と会うなどの行動から発想し、必要に応じて場所、時間帯、気分、同行者を組み合わせる。直近の作品を見て、カフェや買い物など同じ用事に偏らないようにする。
-3. 服に理由を持たせる。歩く距離や座る時間から靴と裾を、荷物と手の使い方からバッグを決める。背景だけが違う案は組み直す。
-4. 調べてから選ぶ。場面は仮案とし、当季の着用例を調べて更新する。その日に着る理由があり、絵を見て真似できる工夫が伝わる案を残す。
+1. Read the request. Separate what was specified from what can be decided on this side. For "more grown-up," do not change the character's age or face; bring the calm through collar shapes, the fall of the fabric, the toes of the shoes. Do not assign the same clothes to the same vague words every time.
+2. Think of different ways to spend the day. Draw on actions — learning, working, making, watching, playing, traveling, meeting people — and combine place, time of day, mood, and companions as needed. Look at recent works and avoid leaning on the same errands, such as cafés and shopping.
+3. Give the clothes reasons. Decide shoes and hems from walking distance and sitting time; decide the bag from what she carries and how her hands are used. Rework any proposal that differs only in background.
+4. Research before choosing. Treat the scene as a draft, research how it is actually worn this season, and update it. Keep proposals that have a reason to be worn that day and whose ideas a viewer can copy from the image.
 
-補った場面は創作上の想定として扱い、ユーザーの指定と分けて書く。同行者を想定しても、勝手に画面には加えない。
+Scenes the AI fills in are treated as creative assumptions and written separately from the user's specifications. Even when a companion is assumed, do not add them to the picture without being asked.
 
-短い依頼は、何を指定されたかで読み分ける。
+Short requests are read differently depending on what was specified.
 
-| 指定の役割 | 例 | 着こなしへの反映 |
+| Role of the specification | Example | How it lands in the styling |
 |---|---|---|
-| 全体の印象 | きちんと見えるけれど気楽に過ごしたい | 服全体の量感、靴、髪、姿勢を決める |
-| 使いたい服 | 手持ちのMA-1を着たい | その服を固定し、合わせる服は自由に選ぶ |
-| 部分的に借りる要素 | 少し無骨さを足したい | 生地の張り、靴底の厚み、金具などから必要なものを選ぶ |
-| 全身の系統 | 本格的なミリタリースタイルにしたい | その系統の着用例を調べ、シルエットや素材から組み立てる |
+| Overall impression | I want to look neat but spend the day at ease | Decides the overall volume of the clothes, the shoes, the hair, the posture |
+| A garment to use | I want to wear the MA-1 I own | Fixes that garment; the pieces combined with it are chosen freely |
+| An element to borrow in part | Add a little ruggedness | Selects what is needed from fabric firmness, sole thickness, hardware, and so on |
+| A full-body genre | I want a full military style | Researches styling examples of that genre and builds from silhouette and materials |
 
-「ミリタリーで」だけなら、無骨さをどの服でどれくらい見せるかも提案に含める。全身をその系統で固めるのは、そう頼まれたときである。たとえば同じ「ミリタリーで」から、展示設営を手伝う日なら両手を空け、裾を絞ったカーゴパンツと短いニットで軽快にする。展覧会の初日に招かれた人なら、すとんと落ちるワンピースに丸い袖のMA-1を羽織り、前を開けて縦の線を見せる。これは発想の例で、決まった組み合わせとしては使わない。
+If the request is only "military," include in the proposal which garments show the ruggedness and how much. Dressing the whole body in a genre happens only when that is what was asked. For example, from the same "military": for a day helping set up an exhibition, keep both hands free and make it light with hem-cinched cargo pants and a short knit. For someone invited to an exhibition's opening day, drape an MA-1 with round sleeves over a straight-falling dress, worn open to show a vertical line. These are examples of how to think, not fixed combinations to reuse.
 
-## 決まりの強さ
+## How strong the rules are
 
-このスキルの決まりには、必ず守るものと標準のものがある。
+The rules in this skill come in two kinds: those that must always be followed, and the standard ones.
 
-必ず守るのは次の5つである。破ると人や権利を損なうか、嘘になる。
+The following five must always be followed. Breaking them harms people or rights, or makes the work a lie.
 
-- 人物の参照と年齢設定を保つ。未成年の人物や幼く見える人物を、性的に見せる服や姿勢で描かない。
-- 実在の人物の顔や装いを丸ごと写さない。実在のブランドロゴ、誌名、読める店名を絵に入れない。
-- 確かめた事実と自分の提案を分ける。開けなかった資料を出典にせず、架空の出典を作らない。
-- 生成した画像は、渡す前に自分で開いて見る。
-- 公開や投稿は、ユーザーがその操作を頼んだときだけ行う。
+- Preserve the character reference and the age setting. Do not depict a minor character, or a character who looks young, in sexualized clothing or poses.
+- Do not copy a real person's face or attire wholesale. Do not put real brand logos, magazine names, or readable shop names into the image.
+- Separate verified facts from your own proposals. Do not cite material you could not open, and do not invent sources.
+- Open every generated image yourself and look at it before handing it over.
+- Publish or post only when the user asks for that operation.
 
-主役は1つ、色は3色まで、4案の提示、記号NGリストなど、ほかの決まりは標準である。ほとんどの回で絵を良くするが、良い絵の条件そのものではない。多色使いが魅力の系統や、意図した復刻のように、外したほうが良くなる回は、理由を一言添えて外してよい。
+The other rules — one lead item, up to three colors, presenting four proposals, the symbol NG list — are standard. They improve most images, but they are not themselves the conditions of a good image. When leaving a rule out would improve the work, as with a genre whose appeal is many colors, or a deliberate revival, you may leave it out with a word of reason.
 
-決まりどおりに作れたことと、良い絵になったことは別である。ユーザーが気に入った絵が標準から外れていたら、絵を直さず、標準のほうを見直す。1回の感想から新しい決まりを増やすこともしない。同じ指摘が別の回でも出たら、その人物の設定に足す。
+Making something according to the rules and making a good image are different things. If an image the user liked departs from the standard, do not fix the image — review the standard. Do not add a new rule from a single impression, either. If the same point comes up in another round, add it to that character's settings.
 
-## 使える機能に合わせる
+## Fit the available capabilities
 
-環境によって、ウェブ閲覧、画像生成、ファイル保存ができないことがある。できなかった工程は、できたことと分けて伝える。
+Depending on the environment, web browsing, image generation, or file saving may be unavailable. Report any step that could not be done separately from what was done.
 
-- ウェブを閲覧できないときは、ユーザーが渡した資料で言えることと自分の提案を分け、流行の主張は「未確認」とする。
-- 画像を生成できないときは、4案の提案と、選ばれた案の生成用プロンプトまでを返す。
-- 人物を保つ依頼で参照画像が足りないときは、必要な画像（顔、全身、画風が分かるもの）を伝え、先に進められる調査と提案を行う。
+- When the web cannot be browsed, separate what can be said from material the user provided from your own proposals, and mark trend claims as "unverified."
+- When images cannot be generated, return the four proposals and the generation prompt for the chosen proposal.
+- When a reference image is missing for a request that must preserve the character, state which images are needed (face, full body, something that shows the art style) and proceed with the research and proposals that can be done first.
 
-## 入力パラメータ
+## Input parameters
 
-生成前に、以下を固定する。指定がなければデフォルトを使い、提案時に明示する。空欄を埋めるための質問は重ねない。聞くのは、人物を特定できないなど制作に支障があるときだけにする。
+Fix the following before generation. When nothing is specified, use the defaults and state them in the proposal. Do not stack questions just to fill in blanks. Ask only when something blocks production, such as being unable to identify the character.
 
-- 人物: 参照画像、年齢設定、残す特徴（髪、目印の小物）、画風。人物の年齢設定と、下の対象年齢は別に扱う。
-- 地域: デフォルトは日本（首都圏）。ユーザーの指定や文脈から分かる地域を優先する。気候・売られている服・街の空気は地域で決まる。海外トレンドをそのまま日本の季節に着せない。
-- 対象年齢: デフォルトは20代。対象読者がずれた出典（中年向け誌など）を混ぜないための基準になる。「大人っぽく」のような印象の指定は、対象年齢を上げる指定として読まない。年上向けの媒体は着方の参考にとどめ、今季の根拠とは分ける。
-- 場面: どこで、何をして、どう見せたいか。指定がなければ「場面から考える」に沿ってAIが補う。
-- 季節・天気: 気温、天気、屋内か屋外か、移動手段。季節は記号ではなく条件として扱う。移動中に必要な防寒着と、画面に写す服は分けて考える。実際の予報を調べていないときは、季節の一般的な目安で考えたと書く。
-- ジャンル（系統）: 必須の入力にしない。全身の系統を指定されたときだけ、その系統の中でトレンドを押さえる。指定がなければ、場面に合う着こなしをその地域・対象年齢のトレンドから探す。
-- 用途: アバター／ヘッダー／コーデ配信／一枚絵／動画の開始画。デフォルトは全身が入る一枚絵。構図（顔が主役か服が主役か）とサイズは用途で決める。
+- Character: reference image, age setting, features to keep (hair, signature accessories), art style. The character's age setting and the target age below are handled separately.
+- Region: the default is Japan (the Tokyo metropolitan area). Prefer a region specified by the user or evident from context. Climate, the clothes on sale, and the air of the streets are decided by region. Do not dress overseas trends onto a Japanese season as-is.
+- Target age: the default is the 20s. This is the baseline that keeps sources aimed at the wrong readership (such as magazines for middle-aged readers) from mixing in. A specification of impression such as "more grown-up" is not read as raising the target age. Media for older readers is used only as a reference for how to wear things, kept separate from the evidence for this season.
+- Scene: where, doing what, and how she wants to look. When unspecified, the AI fills it in along the lines of "Start from the scene."
+- Season and weather: temperature, weather, indoors or outdoors, means of transport. Treat the season as a condition, not a symbol. Think separately about the cold-weather gear needed while traveling and the clothes shown on screen. When you have not checked the actual forecast, write that you worked from the season's general guide values.
+- Genre: do not make it a required input. Only when a full-body genre is specified, cover the trends within that genre. When unspecified, look for styling that suits the scene from the trends of that region and target age.
+- Use: avatar / header / outfit delivery / single image / starting frame for a video. The default is a single image with the full body in frame. Composition (whether the face or the clothes lead) and size are decided by the use.
 
-## ジャンル（系統）の扱い
+## Handling genres
 
-ファッションには系統がある。ゴス、パンク、清楚、ストリート、モード、Y2K、量産型、地雷系、古着、きれいめカジュアル等。
-全身の系統を指定されたときは、メインストリームのトレンドを当てるのではなく、**そのジャンルの中での現在のトレンド**をリサーチする。系統を指定されても、出発点は場面のままである。同じゴスでも、ライブに行く日と美術館に行く日では靴も丈も変わる。
+Fashion has genres: goth, punk, clean and neat (seiso), street, mode, Y2K, ryousangata, jirai-kei, vintage, polished casual, and so on.
+When a full-body genre is specified, do not apply mainstream trends; research **the current trends within that genre**. Even when a genre is specified, the starting point stays the scene. The same goth outfit changes its shoes and lengths between a day at a live show and a day at a museum.
 
-- ジャンルの「記号」に逃げない。ゴス＝黒いドレスに十字架、パンク＝鋲と安全ピン、清楚＝白ワンピースにカーディガン、は季節の記号と同じ失敗である。そのジャンルを実際に着ている人たちが今どう着ているかを調べる。
-- 出典はジャンルの当事者に寄せる。専門誌・専門ブランド・コミュニティの公開投稿を優先し、一般誌の「○○風コーデ」記事だけで判断しない。
-- ジャンルの核（シルエット、素材、色の文法）と、今季の変化（丈、素材、合わせ方）を分けて言語化する。核を外すとジャンルでなくなり、変化がないとコスプレになる。
-- ジャンルは服だけでは決まらない。メイク、髪型・髪色、ネイル、表情、ポーズの態度まで含めて系統である。例: ギャルは服が王道でも、メイクと表情が清楚だとギャルに見えない。逆に表情と態度が決まれば、服が控えめでも系統が立つ。キャラクターの顔立ちと目印は残したまま、そのジャンルの現在のメイク・髪・表情の文法をリサーチして寄せる。古い記号のメイク（平成ギャルの囲み目等）は、リバイバルを意図する場合だけ使う。
-- ジャンルとメインストリームのトレンドは、混ぜるなら一点だけ。例: ゴスの文法に今季のシアー素材を一点入れる。全部混ぜるとどちらの読者にも刺さらない。
-- 4案はジャンルの中での方向性の違いで分ける。例: ゴスなら「クラシック寄り／日常に落としたデイリーゴス／モード寄り／素材で遊ぶ」など。
+- Do not escape into the genre's "symbols." Goth = a black dress and a cross, punk = studs and safety pins, seiso = a white dress and a cardigan are the same failure as the seasonal symbols. Research how people who actually wear that genre are wearing it now.
+- Keep sources close to the genre's own community. Prefer specialist magazines, specialist brands, and public posts from the community; do not judge from general magazines' "X-style outfit" articles alone.
+- Put the genre's core (silhouette, materials, color grammar) and this season's changes (lengths, materials, combinations) into words, separately. Lose the core and it stops being the genre; without change it becomes a costume.
+- A genre is not decided by clothes alone. Makeup, hairstyle and hair color, nails, expression, and the attitude of the pose are all part of the genre. Example: a gyaru look with classic clothes does not read as gyaru if the makeup and expression are seiso. Conversely, if the expression and attitude land, the genre stands even with restrained clothes. While keeping the character's features and signature marks, research the genre's current grammar of makeup, hair, and expression and lean into it. Makeup of old symbols (such as the ringed eyes of Heisei gyaru) is used only when a revival is intended.
+- When mixing a genre with mainstream trends, mix in only one point. Example: bring one point of this season's sheer material into goth grammar. Mix everything and it reaches neither readership.
+- Divide the four proposals by differences of direction within the genre. Example: for goth, "classic-leaning / daily goth brought into everyday wear / mode-leaning / playing with materials," and so on.
 
-## 工程
+## Process
 
-### 1. リサーチ
+### 1. Research
 
-- 仮に決めた場面と、地域・対象年齢（系統の指定があればその系統）に合った今季の着こなしを、実在の出典で確認する。調べた結果が仮の場面や服と違えば、案のほうを直す。ファッション誌・ブランドの公式、信頼できるトレンド記事、Instagram等の公開投稿。
-- 出典は実際に開いて、対象読者（地域・年齢・性別・ジャンル）を確認する。検索結果の見出しと要約だけで拾わない。別レーンの記事を混ぜない。
-- 全身の着用写真を見て、肩から裾の形、重ね順、靴までのつながりを観察する。写っていない箇所を補って事実にしない。
-- 特定の人物のコーデをそのまま複製しない。複数の傾向からオリジナルを組み立てる。1つの作例から借りるのは着方の仕組みまでにする。主役の服、色、小物の組み合わせが1枚の写真と重なったら組み直す。個人の投稿は傾向を見るために使い、出典として名前を挙げるのは媒体、ブランド、公式アカウントを優先する。
-- 同じ季節・同じ系統で続けて作る回は、前回の調査メモを使い、古くなった主張だけ確かめ直す。同じ服の差分では、再調査を理由に服を変えない。
+- Confirm this season's styling that fits the provisionally decided scene and the region and target age (and the genre, if one is specified) against real sources. If the research disagrees with the draft scene or clothes, fix the proposal. Fashion magazines and official brand sources, reliable trend articles, public posts on Instagram and the like.
+- Open each source and confirm its target readership (region, age, gender, genre). Do not pick things up from search-result headlines and summaries alone. Do not mix in articles from another lane.
+- Look at full-body photos of the clothing being worn, and observe the shape from shoulder to hem, the order of layering, and the continuity down to the shoes. Do not fill in parts that are not visible and treat them as fact.
+- Do not replicate one specific person's outfit as-is. Build an original from multiple tendencies. Borrow from a single example only up to the mechanics of how it is worn. If the lead garment, colors, and accessory combination overlap with one photograph, rebuild. Use individuals' posts to read tendencies; when naming sources, prefer media, brands, and official accounts.
+- In rounds that continue in the same season and the same genre, use the previous round's research memo and re-verify only the claims that have gone stale. For variations of the same clothes, do not change the clothes on the grounds of a re-research.
 
-### 2. ファクトチェック
+### 2. Fact-checking
 
-- トレンドの主張ごとに裏を取る。「今年のトレンド」と「今現在の最先端」は別物として区別する。春夏に注目された色を、冬の最旬として主張しない。
-- 独立した複数の資料で確かめる。同じ発表の転載や、同じ撮影の別カットは1件と数える。
-- 裏が取れた主張、取れなかった主張を分ける。取れなかったものは提案の根拠にしないか、「未確認」と明示する。
-- 出典は媒体名・記事タイトル・URL・公開日・確認日で記録する。写真まで見たか、本文だけ読んだかも書き分ける。あとで記事や投稿に使うときに、そのまま根拠になる。
+- Verify each trend claim. Distinguish "this year's trend" from "the cutting edge right now" as separate things. Do not present a color that drew attention in spring/summer as the height of the winter season.
+- Verify against multiple independent sources. Reprints of the same announcement, and different cuts of the same shoot, count as one.
+- Separate claims that were verified from claims that were not. Do not use unverified claims as the basis of a proposal, or mark them explicitly as "unverified."
+- Record sources with media name, article title, URL, publication date, and date checked. Also note whether you saw the photos or only read the text. Recorded this way, they can serve as grounds as-is when used later in articles or posts.
 
-### 3. ファッション構成を固める
+### 3. Fix the fashion composition
 
-生成前に、コーデを文章で言語化する。言語化できないコーデは、生成しても記号の寄せ集めになる。「この場面で、何をどう着ると何が見えるか」を一文で言えれば足りる。商品名を並べただけなら組み直す。
+Before generating, put the outfit into words. An outfit that cannot be put into words becomes a pile of symbols when generated. It is enough to be able to say in one sentence "in this scene, wearing what, how, shows what." If it is just a list of product names, rebuild it.
 
-- 主役は1つ（流行アイテム・色・柄・素材のうち主張するのは1要素まで）。残りはベーシックで受ける。
-- 色は3色まで。ベース2色＋差し色1色。差し色はバッグや靴など小物で入れるのが安全。季節色を全身に塗らない。
-- 季節感は色ではなく、素材の厚み・透け感・光沢と、丈・ボリュームの対比で作る。
-- 靴とバッグとアクセサリーまで決める。そこが格好の格を決める。バッグは場面に要るときだけ持たせる。毎回持たせると、どの絵も同じ手元になる。
-- 実在の街で着られるかを検品する。コスプレ・制服・舞台衣装に見えたらやり直す。ただし一箇所だけ、少しだけ外す。外しがゼロだと無難で終わる。
+- One lead only (among trending items, colors, patterns, and materials, assert at most one element). Let basics carry the rest.
+- Up to three colors. Two base colors plus one accent color. It is safe to bring the accent in through small items such as a bag or shoes. Do not paint the whole body in seasonal colors.
+- Create the seasonal feel not with color but with the thickness, sheerness, and sheen of materials, and with contrasts of length and volume.
+- Decide the shoes, bag, and accessories as well. That is what decides the outfit's polish. Give her a bag only when the scene needs one. Give her one every time and every image ends up with the same hands.
+- Inspect whether it could be worn on a real street. If it reads as a costume, a uniform, or stage wear, redo it. But leave exactly one place slightly off. With zero deviation, it ends up merely safe.
 
-### 4. アイデア段階で4案を提案する
+### 4. Present four proposals at the idea stage
 
-- 画像を生成する前に、構成案を4つテキストで提案し、ユーザーに選んでもらう。生成してから直すより、構成の段階で選ぶ方が安くて速い。
-- 4案は色違いや背景違いにしない。まず過ごし方と見せたい印象で分け、そこからシルエット、重ね方、素材の対比、靴と裾のバランスに違いを出す。場面まで指定されていれば、その場面の中で着方を変える。全身の系統を指定されていれば、全案でその系統を守り、系統の中での方向性で分ける。
-- 各案は見出しと4行ほどに収める。見出しは場面と印象が浮かぶ短い一文にする。続けて、主役の服とその着方、合わせる服と色、靴とバッグ（その場面で選ぶ理由を一言）、根拠にした着方と媒体名を書く。見せ場に合う姿勢の方向を一言添えてよい。ポーズのリファレンス調査は、案が選ばれてから行う。記号チェックは、当たった案にだけ書く。AIが補った場面は、4案の前にまとめて一度断る。おすすめの1案と理由を一言添えてよい。
-- 返答は4案とおすすめを先に置く。調査については、確かめたこと、未確認のこと、出典の一覧を短く添える。細かい経緯は制作メモに回す。読む人は服を選びたいのであって、調査報告を読みたいわけではない。
-- ユーザーが選んだ案だけを生成する。「2の服に4の靴」のような組み合わせも受ける。選ばれなかった案は捨てるか、次回のストックにする。
-- 提案だけを頼まれたら、ここで終える。「全部おまかせで作って」と最終選定まで任されたら、比較は行い、採用案だけを生成する。
+- Before generating any image, present four composition proposals as text and have the user choose. Choosing at the composition stage is cheaper and faster than fixing after generation.
+- Do not make the four proposals mere color or background variants. First divide them by how the day is spent and the impression to convey, then differentiate silhouette, layering, material contrast, and the balance of shoes and hem. If the scene is already specified, vary the styling within that scene. If a full-body genre is specified, keep the genre in all proposals and divide by direction within the genre.
+- Keep each proposal to a headline plus about four lines. Make the headline a short sentence that evokes the scene and the impression. Then write the lead garment and how it is worn, the pieces combined with it and the colors, the shoes and bag (with a word on why they were chosen for that scene), and the styling you based it on with the media name. You may add a word about a posture direction that suits the highlight. Research into pose references happens after a proposal is chosen. Write the symbol check only for proposals it applies to. State scenes the AI filled in once, gathered before the four proposals. You may add a word recommending one proposal, with the reason.
+- Put the four proposals and the recommendation first in the reply. About the research, briefly attach what was verified, what is unverified, and a list of sources. Leave the detailed trail for the production memo. The reader wants to choose clothes, not read a research report.
+- Generate only the proposal the user chose. Accept combinations such as "the clothes of 2 with the shoes of 4." Discard unchosen proposals, or keep them as stock for next time.
+- If only proposals were requested, end here. If the final selection is also left to you with "make it all your choice," do the comparison and generate only the adopted proposal.
 
-### 5. 生成
+### 5. Generation
 
-- 参照画像（アバターの正）をもとに、人物・服装の記述を逐字固定して生成する。全身画像を服装の「正」にすると、動画化や差分でも服装が崩れにくい。
-- 画風は参照画像に合わせる。アニメ顔のキャラクターを半リアル調・実写寄りに寄せると、顔だけ浮いて別人のようになる。プロンプトで画風（アニメイラスト等）を明示し、背景や服の質感も同じ画風の範囲に収める。
-- 人物は参照画像と一般名詞で指す（例: the adult woman in the reference image）。生成先はキャラクターの名前も過去の会話も知らない。名前を入れると、名前から連想した花や色が勝手に足されることがある。年齢設定は、成人なら成人と分かる形で毎回書く。
-- してほしくないことは、してほしい状態に言い換えて書く。「バッグを持たない」より「両手は空いている」。否定の指定は、次に述べる自動の書き直しで落ちやすい。
-- モデルに届いた文を確かめる。生成ツールやサービスには、受け取ったプロンプトを自動で書き直してからモデルに渡すものがある。書き直しの途中で、年齢、画風、否定の指定が消えることがある。書き直し後の文を読める環境では読み、年齢・画風・主役の服の記述が残っているかを見る。幼く読める語（girl、child など）に変わっていたら、その結果は使わない。読めない環境では、結果の絵で同じ点を確かめる。書き直しそのものが悪いとは限らない。困るのは、何が届いたか分からないまま指示を足し続けることである。
-- 顔の向き・表情・ポーズは固定しない。正面で笑顔、だけを繰り返すと毎回同じ絵になる。キャラクターの特徴（髪色、目印の小物、体型）は残したまま、アングル（斜め、振り返り、見上げ・見下ろし）、人物の大きさ、表情、ポーズを回ごとに変える。服装の記述は固定し、変えるのは向きと表情とポーズだけ。
-- ポーズは思いつきで決めず、リファレンスを当たる。ファッション誌のエディトリアル、ストリートスナップ、ブランドのルックブックから、そのジャンル・場面で実際に使われているポーズを調べる。特定の人物を複製せず、ポーズの型（重心の置き方、手の位置、視線の外し方、動きの瞬間）だけを借りる。
-  - 型の例: 歩きの途中（片足が浮く、髪と裾が流れる）、壁にもたれて片足を曲げる、カフェの椅子に座って脚を組む、しゃがんでバッグを見せる、鏡越しの自撮り風、階段に座る、振り返り、コートの裾を翻す、飲み物を持つ手元に視線を落とす。
-  - ポーズはコーデの主役を見せるために選ぶ。スカートのシルエットが主役なら脚の動き、バッグが差し色なら手元、背中のデザインなら振り返り。場面（カフェ、街、階段）と切り離してポーズだけ浮かせない。
-  - 前回と同じポーズの型を連続で使わない。使った型は記録して回す。
-- 髪型もバリエーションの対象である。キャラクターの標準の髪（長さ、色、巻きの強さ）は固定し、アレンジ（ツインテール、ポニーテール、お団子、ハーフアップ、編み込み等）は系統と場面に合わせて変える。アレンジしても標準の髪質感は崩さない。
-- そのキャラクターをそのキャラクターたらしめるアクセサリーや特徴は、系統を変えても極力残す。例: いつも着けている色つきのリボン。系統の色文法と衝突する場合は、形や付け方を系統に寄せてでも、記号そのもの（色、モチーフ）は残す。全部を系統色に染めると、誰の絵か分からなくなる。残す記号は1〜2点に絞り、色数の標準の例外として扱う。
-- 構図は用途で決める。服が主役なら顔や足先が切れてもよい。
+- Always write generation prompts in English. Research and composition memos may be in the user's language, but the text handed to the model is always English. Image models are trained on far more English, and the same specification lands closer to intent in English.
+- Generate from the reference image (the canonical record of the avatar), with the descriptions of the character and the outfit fixed word for word. Making a full-body image the canonical record of the outfit keeps the outfit from breaking down in videos and variations.
+- Match the art style to the reference image. Leaning an anime-faced character toward a semi-realistic or photorealistic style makes only the face float, like a different person. State the art style (anime illustration, and so on) in the prompt, and keep the textures of the background and clothes within the same style's range.
+- Refer to the character by the reference image and a general noun (example: the adult woman in the reference image). The generation destination knows neither the character's name nor past conversations. Including a name can cause flowers or colors associated with the name to be added on their own. Write the age setting, every time, in a form that makes adulthood clear when the character is an adult.
+- Restate things you do not want as the state you do want. "Both hands are free" rather than "not holding a bag." Negative specifications tend to be dropped by the automatic rewriting described next.
+- Check the text that reached the model. Some generation tools and services automatically rewrite the prompt they receive before passing it to the model. In the course of rewriting, the age, the art style, and negative specifications can disappear. In environments where the rewritten text can be read, read it and check that the descriptions of the age, the art style, and the lead garment remain. If it has been changed to words that read as young (such as girl or child), do not use that result. In environments where it cannot be read, check the same points in the resulting image. Rewriting itself is not necessarily bad. The problem is continuing to add instructions without knowing what arrived.
+- Do not fix the face direction, expression, or pose. Repeating "front-facing and smiling" produces the same image every time. While keeping the character's traits (hair color, signature accessories, body type), vary the angle (diagonal, looking back, looking up or down), the size of the figure, the expression, and the pose from round to round. Fix the outfit description; change only the direction, expression, and pose.
+- Do not decide poses on a whim; consult references. Research poses actually used for that genre and scene in fashion-magazine editorials, street snaps, and brand lookbooks. Do not replicate a specific person; borrow only the pose type (how the weight rests, hand placement, how the gaze is averted, the moment of movement).
+  - Examples of types: mid-stride (one foot off the ground, hair and hem flowing), leaning on a wall with one leg bent, sitting in a café chair with legs crossed, crouching to show a bag, a mirror-selfie style, sitting on stairs, looking back, flipping the hem of a coat, gaze dropped to a hand holding a drink.
+  - Choose the pose to show the outfit's lead. If the skirt's silhouette leads, leg movement; if the bag is the accent, the hands; if the design is in the back, looking back. Do not float the pose apart from the scene (café, street, stairs).
+  - Do not use the same pose type in consecutive rounds. Record the types used and rotate them.
+- Hairstyles are also a subject of variation. Fix the character's standard hair (length, color, strength of curl) and vary arrangements (twin tails, ponytail, bun, half-up, braids, and so on) to suit the genre and scene. Do not break the standard hair's texture even when arranged.
+- Accessories and features that make the character that character are kept as much as possible even when the genre changes. Example: a colored ribbon she always wears. If it clashes with the genre's color grammar, lean the shape or the way of wearing it toward the genre, but keep the symbol itself (color, motif). Dye everything in genre colors and it becomes unclear whose image it is. Limit the symbols kept to one or two points, and treat them as an exception to the standard color count.
+- Composition is decided by the use. If the clothes lead, the face or the toes may be cut off.
 
-### 6. 検品
+### 6. Inspection
 
-生成画像は、送る前に実際に開いて見る。次の順に確かめる。
+Open every generated image and look at it before sending. Check in the following order.
 
-1. 人物と破綻。顔立ち、髪、目印が参照と合うか。年齢が設定どおりに見えるか。画風が参照と同じか。指、袖、バッグの持ち手、左右の靴、接地に崩れがないか。
-2. 服。顔と背景を隠したつもりで、決めた構成が全身から読み取れるか。読み取れなければ、どの裾や色の境目が消えたかを特定する。記号NGリストに当たっていないかも見る。
-3. 写真構図。下のNGを確かめる。
-4. 並べたとき。直近の数枚と並べて見比べる。1枚ずつ見ていると気づかないが、並べると、どれも正面寄りの全身の立ち姿で、人物の大きさも持ち物も同じ、ということが起きる。アングル、人物の大きさ、立つ・座る・歩く、手に持つ物を見比べ、続いていたら次の回で変える。
+1. The character and breakage. Do the features, hair, and signature marks match the reference? Does the age read as set? Is the art style the same as the reference? Is there any breakage in the fingers, sleeves, bag handles, left and right shoes, or ground contact?
+2. The clothes. As if hiding the face and background, can the decided composition be read from the whole body? If it cannot, identify which hem or color boundary disappeared. Also check that it does not hit the symbol NG list.
+3. Photographic composition. Check the NG items below.
+4. When lined up. Compare against the last few images side by side. Viewed one at a time you do not notice, but lined up, it happens that every one is a front-leaning full-body standing pose with the figure the same size and the same things in hand. Compare the angle, the size of the figure, standing, sitting, or walking, and what is held in the hands, and if a pattern has continued, change it next round.
 
-写真構図のNG。生成画像は背景を勝手に作るので、人物写真のNG構図がそのまま起きる。プロンプトで予防し、目視で確認する。
+Photographic composition NGs. Generated images build their own backgrounds, so the NG compositions of character photography happen as-is. Prevent them in the prompt and confirm them by eye.
 
-- 串刺し: 背景の木・電柱・街灯・窓枠の縦線が頭の真後ろに来て、頭から生えているように見える。頭の後ろはすっきりした背景（空、壁、ぼけた緑）にし、縦の要素は頭から明確にずらす。
-- 首切り／目刺し: 背景の水平線（手すり、塀、窓枠の横線）が首や目の高さを横切る。横線は肩より下か頭より上に逃がす。
-- タンジェント（接触）: 背景の線や物の縁が、頭・肩・手の輪郭にちょうど触れる／かすめる。明確な隙間か、明確な重なりのどちらかにする。中途半端な接触が一番気持ち悪い。
-- トーンの同化: 暗い髪が暗い背景に、白い服が白い壁に溶けて輪郭が消える。頭と肩の後ろは、髪や服と明度・色が違う背景を選ぶ。
-- 画面端の侵入と明るい塊: 画面の端や角に明るい物、読める看板・文字、半分だけ入った人や車があると視線が逃げる。四辺と四隅をなぞって確認する。
-- 関節での断ち切り: 手首・肘・膝・足首で画面が切れると不自然。全身を入れるか、切るなら太ももや胴の途中など関節以外で切る。
-- 確かめる手順: 頭の輪郭（髪、耳、首、肩）をなぞり、背景の線が刺さっていないか見る。次に四辺と四隅を見る。最後に縮小表示で、主役より目立つ明るい塊がないか見る。
+- Impalement: a vertical line in the background — a tree, a utility pole, a streetlight, a window frame — comes directly behind the head and looks as if it grows out of it. Keep the space behind the head clean (sky, a wall, blurred green) and shift vertical elements clearly away from the head.
+- Neck cut / eye stab: a horizontal line in the background (a handrail, a fence, the crossbar of a window frame) crosses at the height of the neck or the eyes. Move horizontal lines below the shoulders or above the head.
+- Tangents (touching): a line or the edge of an object in the background just touches or grazes the outline of the head, shoulders, or hands. Make it either a clear gap or a clear overlap. Half-hearted contact feels the worst.
+- Tone merging: dark hair dissolves into a dark background, or white clothes into a white wall, and the outline disappears. Behind the head and shoulders, choose a background whose lightness and color differ from the hair and clothes.
+- Intrusions at the frame edges and bright masses: a bright object, a readable sign or text, or a half-entered person or car at an edge or corner of the frame draws the eye away. Trace the four sides and four corners to check.
+- Cutting at joints: cutting the frame at a wrist, elbow, knee, or ankle looks unnatural. Either include the full body, or cut at a non-joint place such as mid-thigh or mid-torso.
+- Checking procedure: trace the outline of the head (hair, ears, neck, shoulders) and look for background lines stabbing into it. Next, look at the four sides and four corners. Finally, at reduced size, check that there is no bright mass more conspicuous than the lead.
 
-作り直すときは、外れ方を見分ける。構成に問題がなく、絵だけが崩れた（指が崩れた、裾が消えた）なら、文を変えずにもう一度生成する。画像生成には当たり外れがあり、同じ文でも結果は変わる。文が曖昧だったなら、原因の1か所だけを直す。一度に複数を直すと、何が効いたか分からなくなる。作り直しは指定がなければ2回までとし、直らなければ難点を伝えてユーザーの判断を待つ。
+When remaking, distinguish how it missed. If the composition is fine and only the image broke (fingers broke, a hem disappeared), generate again without changing the text. Image generation has hits and misses, and the same text gives different results. If the text was vague, fix only the one place that caused it. Fixing several at once makes it impossible to tell what worked. Unless specified, remake at most twice; if it still does not resolve, report the difficulty and wait for the user's judgment.
 
-AIの検品が見るのは、欠陥と、決めた構成が絵に出たかまでである。「真似したいか」は自分でも問うが、良し悪しを決めるのはユーザーである。AIが自分の出力を推しても当たるとは限らないので、自己採点を採用の根拠にしない。採用されなかった画像を黙って納品しない。
+What the AI's inspection sees is defects, and whether the decided composition appeared in the image. It does ask itself "would I want to copy this?", but the user decides good or bad. AI praise of its own output is not guaranteed to land, so do not use self-scoring as the basis for adoption. Do not quietly deliver images that were not adopted.
 
-### 7. 記録
+### 7. Records
 
-- 制作メモに、採用案、場面（ユーザーの指定とAIが補った分を分ける）、生成に使った文（固定した人物と服の記述）、出典、使ったポーズの型と髪型、検品で見つけた点を残す。
-- カテゴリは出来上がった全身を見てから付ける。企画を始めるときに決める必要はない。主な系統（全身を一番よく説明する言葉）、印象、場面、着方の工夫を分けて書くと、あとで探しやすい。カテゴリが違っても、同じ短い上着、同じ裾、同じ足元が続いていたら、次の回で変える。
-- ユーザーの言葉と自分の解釈を分けて書く。ユーザーが選んだ理由を話していなければ「記録なし」とし、推測で埋めない。採用や公開の承認を推定しない。
-- 気に入られた絵は、生成に使った文と、分かればシード値を一緒に残す。次に同じ雰囲気を狙うとき、文を固定してシードだけを変えられる。
+- In the production memo, leave the adopted proposal, the scene (separating the user's specifications from what the AI filled in), the text used for generation (the fixed descriptions of the character and the clothes), the sources, the pose type and hairstyle used, and the points found in inspection.
+- Attach categories after seeing the finished full body. There is no need to decide them when starting a project. Writing separately the main genre (the word that best explains the whole body), the impression, the scene, and the styling ideas makes them easy to find later. Even across different categories, if the same short top, the same hem, and the same footwear have continued, change them next round.
+- Write the user's words and your own interpretation separately. If the user has not said why they chose something, write "no record" and do not fill it in by guesswork. Do not presume approval for adoption or publication.
+- For images that were liked, keep the text used for generation and, if known, the seed value together. Next time you aim for the same atmosphere, you can fix the text and vary only the seed.
 
-## 公開する前に
+## Before publishing
 
-画像を公開の場に出すと分かっているときに確かめる。規約は変わるので、投稿する時点の原文を読む。
+Check these when you know the image will be put out in public. Terms change, so read the original text as of the time of posting.
 
-- 生成に使ったモデルやサービスの利用条件。商用利用、AI生成であることの表示、利用できる地域を見る。
-- 投稿先の、AI生成コンテンツの表示ルール。AI生成を示す情報が画像に自動で付くとは限らないので、表示は手で付ける前提で考える。
-- 背景に、見分けのつく実在の建物、読める看板や店名、ロゴが写っていないか。写っていれば作り直すか、ユーザーに知らせる。
-- 実在の人物に似ていないか。
+- The terms of use of the model or service used for generation. Look at commercial use, indication that it is AI-generated, and the regions where it may be used.
+- The posting destination's rules on displaying AI-generated content. AI-generation information is not necessarily attached to the image automatically, so plan on attaching the indication by hand.
+- Whether a recognizable real building, a readable sign or shop name, or a logo appears in the background. If one does, remake it or inform the user.
+- Whether it resembles a real person.
 
-このスキルは法的な判断をしない。条文と提供元の説明が食い違うときや、読んでも分からないときは、そのままユーザーに伝え、提供元の窓口への問い合わせを勧める。
+This skill makes no legal judgments. When the terms and the provider's explanations conflict, or when reading them still leaves things unclear, convey that to the user as-is and recommend asking the provider's contact point.
 
-## 記号NGリスト
+## Symbol NG list
 
-出たら差し替える標準の一覧である。意図した定番や復刻は、理由を添えて活かしてよい。
+A standard list of things to replace when they appear. Deliberate classics and revivals may be kept, with a reason attached.
 
-- 春: ピンクのカーディガン＋花柄ワンピース、桜色の全身コーデ
-- 夏: 麦わら帽子＋白ワンピース、ひまわり柄、爽やかブルーの全身
-- 秋: 茶色いニット＋紅葉色スカート、ベレー帽で秋を主張
-- 冬: 白ファー＋雪、赤いマフラーで冬を主張、クリスマス配色
-- ジャンル: ゴス＝十字架と黒ドレス、パンク＝鋲と安全ピン、清楚＝白ワンピースにカーディガン、といった系統の記号の寄せ集め
-- 通年: 季節の花・果物の柄で季節を説明する、背景と服の色を同化させる
+- Spring: pink cardigan + floral dress, an all-over cherry-blossom-pink outfit
+- Summer: straw hat + white dress, sunflower patterns, an all-over refreshing blue
+- Autumn: brown knit + autumn-leaf-colored skirt, asserting autumn with a beret
+- Winter: white fur + snow, asserting winter with a red scarf, Christmas color schemes
+- Genres: piles of genre symbols such as goth = crosses and a black dress, punk = studs and safety pins, seiso = a white dress with a cardigan
+- Year-round: explaining the season with seasonal flower or fruit patterns, merging the background's colors with the clothes' colors
 
-差し替えの方向: 季節色は小物へ。柄は一点へ。背景の季節演出と服の主張を分ける。ジャンルの核は残し、記号だけを今の着こなしに置き換える。
+Directions for replacement: seasonal colors go to small items. Patterns go to one point. Separate the background's seasonal staging from the clothes' statement. Keep the genre's core, and replace only the symbols with how it is worn now.
 
-## 作例
+## Examples
 
-作者が実際に制作した組み合わせである。考え方の見本として読み、流行の根拠や決まった組み合わせとしては使わない。そのまま繰り返すと、これが新しい記号になる。
+Combinations the author actually produced. Read them as samples of how to think; do not use them as grounds for trends or as fixed combinations. Repeat them as-is and they become new symbols.
 
-- 春: ミントの短丈カーディガン＋レースの裾見せ＋ワイドデニム＋赤いバッグ（差し色はバッグだけ、主役はシルエット）
-- 夏: 黒のノースリーブワンピース＋シアーレースの重ね着＋クリアバッグ＋ストラップヒール（涼しさは素材で、色は黒で締める）
-- 冬: ミントのファージャケット＋クリームのタートル＋黒プリーツミニ＋ロングブーツ（色はミント一点、他は黒と生成り）
-- 冬（系統の指定がミリタリーの回）: バターイエローの短丈フリース＋オリーブの太いカーゴパンツ＋こげ茶のショートブーツ＋銀の小さなバッグ（主役はカーゴのポケットと膝のボリューム。迷彩や金具を足さず、形と素材で系統を出す。色は標準より1つ多いが、こげ茶はオリーブになじみ、目立つのは銀のバッグだけ。ベンチに座る姿勢でポケットを見せる）
+- Spring: a mint short cardigan + lace hem showing + wide denim + a red bag (the accent is the bag only; the lead is the silhouette)
+- Summer: a black sleeveless dress + a sheer lace layer + a clear bag + strap heels (coolness through materials, tightened with black)
+- Winter: a mint fur jacket + a cream turtleneck + a black pleated mini + long boots (the color is mint at one point; the rest is black and ecru)
+- Winter (a round where the specified genre was military): a butter-yellow short fleece + olive thick cargo pants + dark-brown short boots + a small silver bag (the lead is the cargo pockets and the volume at the knees. Without adding camouflage or hardware, the genre is brought out through shape and material. There is one more color than the standard, but the dark brown blends into the olive, and the only thing that stands out is the silver bag. The pockets are shown with a pose seated on a bench)
 
-共通点: 主役が1つ、色を3色前後に絞っている、靴とバッグまで決まっている、街で着られる。
+Common points: one lead, colors narrowed to around three, shoes and bag decided, wearable on the street.
 
-## 運用モード
+## Operating modes
 
-- フル版（アバター、ヘッダー、一枚絵）: リサーチ→ファクトチェック→構成→4案提案→選択→生成→検品→記録。全部やる。
-- 軽量版（定期コーデ配信など）: リサーチとファクトチェックは維持し、案は1つに絞って提示する。承認負担と鮮度を優先する。ただし記号チェックと検品は省略しない。
-- 差分（採用済みの服の別ポーズ、別構図）: 調査と4案を省く。採用済みの全身画像と服の記述をそのまま使い、指示された点だけを変える。
+- Full version (avatar, header, single image): research → fact-checking → composition → four proposals → selection → generation → inspection → records. Do all of it.
+- Lightweight version (regular outfit delivery and the like): keep the research and fact-checking, and narrow the proposals to one. Prioritize approval burden and freshness. But do not omit the symbol check or the inspection.
+- Variations (a different pose or composition of an already adopted outfit): skip the research and the four proposals. Use the adopted full-body image and the outfit description as-is, and change only the points instructed.
