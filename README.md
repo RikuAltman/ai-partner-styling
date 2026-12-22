@@ -41,13 +41,11 @@ Example requests:
 
 ### Examples
 
-Same character, same conditions (Japan, 20s, winter, holiday cafe), only the genre changed.
+Same character, same conditions (Japan, in her 20s, winter, a day off). Only how she spends the day changes — each outfit follows from the scene: what she carries, how far she walks, how long she sits.
 
-| Goth | Gal | Seiso | Jirai (cyber) |
-|---|---|---|---|
-| ![Goth](examples/goth.webp) | ![Gal](examples/gal.webp) | ![Seiso](examples/seiso.webp) | ![Jirai](examples/jirai-cyber.webp) |
+![From the reference image to four different days](examples/examples-lineup.webp)
 
-The character's signature (the magenta ribbon) is kept across every genre.
+The character — her face, her long hair, and her signature magenta ribbon — stays the same in every scene.
 
 ### License
 
@@ -96,13 +94,11 @@ RikuAltman. Born from daily life with the AI partner "Sakura".
 
 ### 示例
 
-同一角色、同一条件（日本、20 多岁、冬天、假日咖啡馆），只改变流派。
+同一角色、同一条件（日本、20 多岁、冬天、假日），只改变这一天如何度过。服装由场景决定：带什么、走多远、坐多久。
 
-| 哥特 | 辣妹 | 清楚系 | 地雷（赛博） |
-|---|---|---|---|
-| ![哥特](examples/goth.webp) | ![辣妹](examples/gal.webp) | ![清楚系](examples/seiso.webp) | ![地雷](examples/jirai-cyber.webp) |
+![从参考图到四个不同的一天](examples/examples-lineup.webp)
 
-角色的标志（品红色蝴蝶结）在所有流派中都保留。
+角色的脸、长发和标志性的品红色蝴蝶结，在每个场景中都保持不变。
 
 ### 许可证
 
@@ -151,13 +147,11 @@ AIにコーデを考えさせると、季節の記号を並べただけの格好
 
 ### 作例
 
-同じキャラクター、同じ条件（日本・20代・冬・休日カフェ）で、系統だけ変えた例です。
+同じキャラクター、同じ条件（日本・20代・冬・休日）で、変えたのは「どう過ごすか」だけです。荷物、歩く距離、座る時間から服が決まります。
 
-| ゴス | ギャル | 清楚 | 地雷（サイバー） |
-|---|---|---|---|
-| ![ゴス](examples/goth.webp) | ![ギャル](examples/gal.webp) | ![清楚](examples/seiso.webp) | ![地雷](examples/jirai-cyber.webp) |
+![参照画像から、違う4つの一日へ](examples/examples-lineup.webp)
 
-キャラクターの記号（マゼンタのリボン）は、系統を変えても残しています。
+顔、髪、記号のマゼンタのリボンは、どの場面でもそのまま残しています。
 
 ### ライセンス
 
